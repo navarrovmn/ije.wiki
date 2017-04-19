@@ -21,8 +21,13 @@ Para vencer, será necessário passar pelas 3 fases vencendo os 3 bosses do jogo
 * SDL2
 * Cmake
 
-Para compilar, vá até a pasta raíz e execute o script cmake.sh. Após isso, entre no diretório build e rode o comando "make".
+Para compilar, vá até a pasta raíz e execute:
 
+`./cmake.sh` 
+
+Após esse comando, entre na pasta recém-criada build e execute:
+
+`make` 
 
 
 
